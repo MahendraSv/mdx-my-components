@@ -1,0 +1,4 @@
+.my-price { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; padding: 18px 20px; border: 1px solid #d3d6dd; border-radius: 12px; }
+.my-price-featured { border: 2px solid #0f766e; background: #ecfdf8; }
+.my-price-amount { font-size: 22px; font-weight: 600; color: #0f766e; }
+.my-price button { padding: 6px 14px; border: 0; border-radius: 8px; background: #0f766e; color: #ffffff; cursor: pointer; }

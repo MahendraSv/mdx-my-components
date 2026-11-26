@@ -1,0 +1,17 @@
+{
+  "name": "my-components",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Custom MDX components, previewed in MDX IDE from ../mdx-ide-docs.",
+  "scripts": {
+    "build": "esbuild src/index.tsx --bundle --format=esm --jsx=automatic --define:process.env.NODE_ENV='\"production\"' --external:react --external:react/jsx-runtime --external:react-dom --outfile=../mdx-ide-docs/.mdx-ide/components.js",
+    "manifest": "pnpm --dir ../mdx-ide manifest --src \"$PWD/src/**/*.tsx\" --src \"$PWD/../mdx-ide/preview-runtime/src/components.tsx\" --package @my/ui --out \"$PWD/../mdx-ide-docs/.mdx-ide/component-manifest.json\"",
+    "update": "npm run build && npm run manifest"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "esbuild": "^0.28.2",
+    "react": "^19.3.1"
+  }
+}
